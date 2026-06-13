@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology & Digital Support</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <div id="scrollProgress"></div>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-laptop-code"></i>
+                Digital Support
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#stats" class="nav-link">Statistics</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle" aria-label="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <div class="hamburger" aria-label="Open menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="close-menu" aria-label="Close menu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <ul>
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#stats" class="nav-link">Statistics</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+
+        <div class="hero-content" data-aos="fade-right">
+            <span class="hero-badge">
+                <i class="fa-solid fa-star"></i>
+                Trusted by 1,500+ citizens
+            </span>
+
+            <h1>
+                Empowering Communities Through
+                <span id="typing"></span>
+            </h1>
+
+            <p>
+                Learn digital payments, cyber security,
+                government services and technology skills — free workshops
+                designed for students, farmers, and senior citizens.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#services" class="btn primary">
+                    <i class="fa-solid fa-rocket"></i>
+                    Explore Services
+                </a>
+                <a href="#contact" class="btn secondary">
+                    <i class="fa-solid fa-envelope"></i>
+                    Contact Us
+                </a>
+            </div>
+
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <i class="fa-solid fa-check-circle"></i>
+                    <span>100% Free Training</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fa-solid fa-check-circle"></i>
+                    <span>Hands-on Workshops</span>
+                </div>
+                <div class="hero-feature">
+                    <i class="fa-solid fa-check-circle"></i>
+                    <span>Local Language Support</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image" data-aos="fade-left">
+            <div class="hero-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+                    alt="Technology">
+                <div class="floating-card card-1">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div>
+                        <strong>Safe Online</strong>
+                        <span>Cyber tips daily</span>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <div>
+                        <strong>UPI Ready</strong>
+                        <span>Pay in seconds</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">What We Offer</span>
+            <h2>Our Services</h2>
+            <p>Practical training programs to help you navigate the digital world with confidence.</p>
+        </div>
+
+        <div class="service-grid">
+            <div class="card service-card" data-aos="zoom-in" data-service="payments">
+                <div class="card-icon">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+                <h3>Digital Payments</h3>
+                <p>UPI, QR Code, Mobile Banking &amp; wallet training for everyday transactions.</p>
+                <ul class="card-list">
+                    <li>PhonePe, GPay, Paytm setup</li>
+                    <li>Scan &amp; pay safely</li>
+                    <li>Transaction history &amp; receipts</li>
+                </ul>
+                <button class="card-btn">Learn More <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class="card service-card" data-aos="zoom-in" data-aos-delay="100" data-service="security">
+                <div class="card-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3>Cyber Security</h3>
+                <p>Online safety awareness, scam prevention, and password best practices.</p>
+                <ul class="card-list">
+                    <li>Spot phishing &amp; fraud calls</li>
+                    <li>Secure passwords &amp; 2FA</li>
+                    <li>Safe social media habits</li>
+                </ul>
+                <button class="card-btn">Learn More <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class="card service-card" data-aos="zoom-in" data-aos-delay="200" data-service="govt">
+                <div class="card-icon">
+                    <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <h3>Government Services</h3>
+                <p>DigiLocker, Aadhaar, PAN, UMANG &amp; e-governance portal guidance.</p>
+                <ul class="card-list">
+                    <li>Download certificates online</li>
+                    <li>Apply for schemes &amp; subsidies</li>
+                    <li>Track application status</li>
+                </ul>
+                <button class="card-btn">Learn More <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class="card service-card" data-aos="zoom-in" data-aos-delay="300" data-service="literacy">
+                <div class="card-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <h3>Digital Literacy</h3>
+                <p>Basic computer, smartphone, and internet skills for all age groups.</p>
+                <ul class="card-list">
+                    <li>Email &amp; video calls</li>
+                    <li>Online shopping basics</li>
+                    <li>Job search &amp; forms</li>
+                </ul>
+                <button class="card-btn">Learn More <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Simple Process</span>
+            <h2>How It Works</h2>
+            <p>Getting started with digital skills is easy — just four simple steps.</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item" data-aos="fade-up">
+                <div class="timeline-number">01</div>
+                <div class="timeline-content">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <h3>Register for a Workshop</h3>
+                    <p>Fill out the contact form or visit your nearest community center to sign up for upcoming sessions.</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="timeline-number">02</div>
+                <div class="timeline-content">
+                    <i class="fa-solid fa-users"></i>
+                    <h3>Attend Hands-on Training</h3>
+                    <p>Join small-group sessions with patient trainers who guide you step by step on real devices.</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="timeline-number">03</div>
+                <div class="timeline-content">
+                    <i class="fa-solid fa-laptop"></i>
+                    <h3>Practice with Support</h3>
+                    <p>Try UPI payments, government portals, and safety checks with trainers available to help.</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="timeline-number">04</div>
+                <div class="timeline-content">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h3>Become Digitally Independent</h3>
+                    <p>Receive a completion certificate and access to ongoing support via our helpline.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources -->
+    <section id="resources" class="resources">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Quick Guides</span>
+            <h2>Digital Resources</h2>
+            <p>Essential tips and checklists to keep you safe and productive online.</p>
+        </div>
+
+        <div class="tabs" data-aos="fade-up">
+            <button class="tab-btn active" data-tab="payments">
+                <i class="fa-solid fa-wallet"></i> Payments
+            </button>
+            <button class="tab-btn" data-tab="security">
+                <i class="fa-solid fa-lock"></i> Security
+            </button>
+            <button class="tab-btn" data-tab="govt">
+                <i class="fa-solid fa-landmark"></i> Govt Services
+            </button>
+            <button class="tab-btn" data-tab="tips">
+                <i class="fa-solid fa-lightbulb"></i> Daily Tips
+            </button>
+        </div>
+
+        <div class="tab-panels">
+            <div class="tab-panel active" id="payments">
+                <div class="resource-grid">
+                    <div class="resource-card">
+                        <h4><i class="fa-solid fa-qrcode"></i> UPI Safety Checklist</h4>
+                        <ul>
+                            <li>Never share your UPI PIN with anyone</li>
+                            <li>Verify recipient name before paying</li>
+                            <li>Use official apps from Play Store / App Store</li>
+                            <li>Enable transaction alerts on your bank app</li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <h4><i class="fa-solid fa-receipt"></i> Common UPI Apps</h4>
+                        <div class="app-badges">
+                            <span class="app-badge">PhonePe</span>
+                            <span class="app-badge">Google Pay</span>
+                            <span class="app-badge">Paytm</span>
+                            <span class="app-badge">BHIM</span>
+                        </div>
+                        <p class="resource-note">All UPI apps work with any bank account — choose the one you find easiest.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-panel" id="security">
+                <div class="resource-grid">
+                    <div class="resource-card">
+                        <h4><i class="fa-solid fa-triangle-exclamation"></i> Red Flags to Watch</h4>
+                        <ul>
+                            <li>Calls claiming to be from "bank KYC department"</li>
+                            <li>Links asking you to "verify Aadhaar urgently"</li>
+                            <li>Offers that sound too good to be true</li>
+                            <li>Requests for OTP over phone or message</li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <h4><i class="fa-solid fa-key"></i> Strong Password Tips</h4>
+                        <ul>
+                            <li>Use 12+ characters with letters, numbers &amp; symbols</li>
+                            <li>Never reuse passwords across apps</li>
+                            <li>Enable two-factor authentication (2FA)</li>
+                            <li>Report fraud to cybercrime.gov.in</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-panel" id="govt">
+                <div class="resource-grid">
+                    <div class="resource-card">
+                        <h4><i class="fa-solid fa-folder-open"></i> DigiLocker Guide</h4>
+                        <ul>
+                            <li>Store Aadhaar, PAN, marksheets digitally</li>
+                            <li>Share verified documents with employers</li>
+                            <li>No need to carry physical copies</li>
+                            <li>Free app — link with Aadhaar to start</li>
+                        </ul>
+                    </div>
+                    <div class="resource-card">
+                        <h4><i class="fa-solid fa-mobile"></i> UMANG App</h4>
+                        <ul>
+                            <li>Access 200+ government services in one app</li>
+                            <li>EPFO, passport, tax, and pension services</li>
+                            <li>Track grievances and application status</li>
+                            <li>Available in 13 Indian languages</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-panel" id="tips">
+                <div class="tips-carousel">
+                    <div class="tip-card active">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <p>"Always lock your phone with a PIN or fingerprint — it's your first line of defense."</p>
+                        <span>— Cyber Security Tip #1</span>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <p>"Update your apps regularly — updates often fix security vulnerabilities."</p>
+                        <span>— Cyber Security Tip #2</span>
+                    </div>
+                    <div class="tip-card">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <p>"Use Wi-Fi only on trusted networks. Avoid public Wi-Fi for banking or payments."</p>
+                        <span>— Cyber Security Tip #3</span>
+                    </div>
+                    <div class="tip-dots">
+                        <button class="tip-dot active" data-tip="0"></button>
+                        <button class="tip-dot" data-tip="1"></button>
+                        <button class="tip-dot" data-tip="2"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section id="stats" class="stats">
+        <div class="stat-box" data-aos="fade-up">
+            <i class="fa-solid fa-users"></i>
+            <h2 class="counter" data-target="1500">0</h2>
+            <p>Citizens Trained</p>
+        </div>
+
+        <div class="stat-box" data-aos="fade-up" data-aos-delay="100">
+            <i class="fa-solid fa-chalkboard-user"></i>
+            <h2 class="counter" data-target="120">0</h2>
+            <p>Workshops Conducted</p>
+        </div>
+
+        <div class="stat-box" data-aos="fade-up" data-aos-delay="200">
+            <i class="fa-solid fa-chart-line"></i>
+            <h2 class="counter" data-target="95">0</h2>
+            <p>Success Rate %</p>
+        </div>
+
+        <div class="stat-box" data-aos="fade-up" data-aos-delay="300">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <h2 class="counter" data-target="25">0</h2>
+            <p>Villages Covered</p>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Success Stories</span>
+            <h2>What People Say</h2>
+            <p>Real stories from citizens who transformed their digital lives.</p>
+        </div>
+
+        <div class="testimonial-slider" data-aos="fade-up">
+            <div class="testimonial-track">
+                <div class="testimonial-card active">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"I learned UPI payments in one afternoon. Now I pay electricity bills from my phone without visiting the office."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RK</div>
+                        <div>
+                            <strong>Ramesh Kumar</strong>
+                            <span>Farmer, Rajasthan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"The cyber security workshop saved me from a scam call. I now know never to share OTP with anyone."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SP</div>
+                        <div>
+                            <strong>Sunita Patel</strong>
+                            <span>Homemaker, Gujarat</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"DigiLocker training helped me download my son's marksheet for college admission in minutes."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AM</div>
+                        <div>
+                            <strong>Arun Mehta</strong>
+                            <span>Parent, Maharashtra</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-controls">
+                <button class="slider-btn prev" aria-label="Previous testimonial">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="slider-dots">
+                    <button class="slider-dot active" data-slide="0"></button>
+                    <button class="slider-dot" data-slide="1"></button>
+                    <button class="slider-dot" data-slide="2"></button>
+                </div>
+                <button class="slider-btn next" aria-label="Next testimonial">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Got Questions?</span>
+            <h2>Frequently Asked Questions</h2>
+            <p>Find answers to common questions about our programs.</p>
+        </div>
+
+        <div class="faq-list">
+            <div class="faq-item" data-aos="fade-up">
+                <button class="faq-question">
+                    What is Digital Support?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Digital Support is a community initiative that trains citizens in technology and digital government services. We run free workshops on UPI payments, cyber security, DigiLocker, and basic smartphone skills.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="50">
+                <button class="faq-question">
+                    Is training free?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, all awareness programs and workshops are completely free. We are funded by community grants and volunteer trainers who believe in digital inclusion for everyone.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                <button class="faq-question">
+                    Who can participate?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Anyone can join — students, farmers, homemakers, senior citizens, and small business owners. No prior computer knowledge is required. Sessions are available in Hindi and regional languages.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="150">
+                <button class="faq-question">
+                    Do I need my own smartphone?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Bringing your own device is recommended so you can practice on the phone you use daily. However, we also provide demo devices at workshop centers for those who don't have smartphones yet.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                <button class="faq-question">
+                    How do I register for a workshop?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Fill out the contact form on this page with your name, email, and preferred topic. Our team will call you within 2–3 business days with the nearest workshop schedule and location.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Get In Touch</span>
+            <h2>Contact Us</h2>
+            <p>Have questions or want to join a workshop? We'd love to hear from you.</p>
+        </div>
+
+        <div class="contact-wrapper" data-aos="fade-up">
+            <div class="contact-info">
+                <div class="info-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Visit Us</h4>
+                        <p>Community Center, Main Road<br>Your City, India</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Call Us</h4>
+                        <p>+91 98765 43210<br>Mon–Sat, 9 AM – 6 PM</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email Us</h4>
+                        <p>support@digitalsupport.org<br>We reply within 24 hours</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <label for="name">Your Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <label for="email">Your Email</label>
+                </div>
+                <div class="form-group">
+                    <select id="topic" required>
+                        <option value="" disabled selected>Select a Topic</option>
+                        <option value="payments">Digital Payments</option>
+                        <option value="security">Cyber Security</option>
+                        <option value="govt">Government Services</option>
+                        <option value="literacy">Digital Literacy</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <label for="topic">Topic</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    <label for="message">Your Message</label>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <span class="btn-text">Send Message</span>
+                    <span class="btn-loader"><i class="fa-solid fa-spinner fa-spin"></i></span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    Digital Support
+                </div>
+                <p>Empowering communities with free digital literacy and technology training across India.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Programs</h4>
+                <ul>
+                    <li><a href="#">UPI Training</a></li>
+                    <li><a href="#">Cyber Safety</a></li>
+                    <li><a href="#">DigiLocker Help</a></li>
+                    <li><a href="#">Senior Citizen Tech</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Stay Updated</h4>
+                <p>Get workshop alerts and digital safety tips.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Technology &amp; Digital Support Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="topBtn" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastMessage"></span>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
